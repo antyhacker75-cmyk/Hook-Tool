@@ -1776,7 +1776,7 @@ public class MainActivity extends AppCompatActivity {
         for (int id : viewIds) {
             BorderStylers.applyRainbowBorder(this, id, 12, 3);
         }
-        new CheckPastebinContent().execute("https://phantomcodes.x10.mx/upload/MgubsJavaHookerV7.txt");
+        new CheckPastebinContent().execute("https://my-angge.x10.mx/uploads/updatertool.txt");
         Intent intent = getIntent();
         String value = intent.getStringExtra("zxcvbnm");
         if (!"LoginActivity.class".equals(value)) {
