@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:gravity="center"
+        android:orientation="vertical"
+        android:id="@+id/linear1"
+        android:background="@drawable/bga"
+        android:padding="8dp"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+        <WebView
+            android:id="@+id/webView1"
+            android:background="@android:color/transparent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/linear4"
+            android:padding="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"/>
+        <TextView
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#ffffff"
+            android:gravity="center"
+            android:id="@+id/textview1"
+            android:background="@android:color/transparent"
+            android:padding="8dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mgubs Login\10Welcome To Mgubs Java Hooker V7"/>
+        <LinearLayout
+            android:gravity="center"
+            android:orientation="vertical"
+            android:id="@+id/linear5"
+            android:padding="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp">
+            <TextView
+                android:textSize="12sp"
+                android:textColor="#ffffff"
+                android:id="@+id/textview4"
+                android:padding="8dp"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+        <EditText
+            android:textSize="14sp"
+            android:textColor="#00ff00"
+            android:textColorHint="#ffffff"
+            android:id="@+id/edittext1"
+            android:background="@android:color/transparent"
+            android:padding="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Your Key..."/>
+        <LinearLayout
+            android:orientation="horizontal"
+            android:id="@+id/linear3"
+            android:layout_width="match_parent"
+            android:layout_height="25dp"/>
+        <Button
+            android:textSize="14sp"
+            android:textColor="#9e9e9e"
+            android:id="@+id/button1"
+            android:background="@android:color/transparent"
+            android:padding="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Sign In"/>
+    </LinearLayout>
+</LinearLayout>
