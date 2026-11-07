@@ -22,7 +22,7 @@ public class NativeCheck {
             String hwid = userKey + getAndroidID(context);
             String str = (hwid + getDeviceModel()) + getDeviceBrand();
             String UUID = getDeviceUniqueIdentifier();
-            String postData = "game=CODM&user_key=" + userKey + "&serial=" + UUID;
+            String postData = "game=CODMPREM&user_key=" + userKey + "&serial=" + UUID;
             URL url = new URL("https://my-angge.x10.mx/connect");
             HttpsURLConnection conn = (HttpsURLConnection) url.openConnection();
             conn.setRequestMethod("POST");
@@ -55,7 +55,7 @@ public class NativeCheck {
             if (rng + 30 <= currentTime) {
                 return "Expired rng.";
             }
-            String auth = "CODM-" + userKey + "-" + UUID + "-Vm8Lk7Uj2JmsjCPVPVjrLa7zgfx3uz9E";
+            String auth = "CODMPREM-" + userKey + "-" + UUID + "-Vm8Lk7Uj2JmsjCPVPVjrLa7zgfx3uz9E";
             String outputAuth = calcMD5(auth);
             if (token.equals(outputAuth)) {
                 return "OK";
