@@ -409,6 +409,10 @@ public class MainActivity extends AppCompatActivity {
 
         @Override
         public void onPostExecute(String content) {
+            if (content == null || content.trim().isEmpty()) {
+                MainActivity.this.showToast("Cannot reach my-angge.x10.mx. Check your internet connection or try again later.");
+                return;
+            }
             String content2 = removespacesandcomments(content);
             String[] validUsers = {"active"};
             boolean isValidUser = false;
