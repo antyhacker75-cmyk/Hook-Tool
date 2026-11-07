@@ -15,6 +15,12 @@ android {
         versionName = "8.0"
     }
 
+    // This app intentionally retains its legacy target SDK for compatibility.
+    // It is not configured for Google Play distribution.
+    lint {
+        disable += "ExpiredTargetSdkVersion"
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
