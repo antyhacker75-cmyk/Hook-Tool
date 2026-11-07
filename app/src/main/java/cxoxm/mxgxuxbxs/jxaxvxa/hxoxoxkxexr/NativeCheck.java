@@ -23,7 +23,7 @@ public class NativeCheck {
             String str = (hwid + getDeviceModel()) + getDeviceBrand();
             String UUID = getDeviceUniqueIdentifier();
             String postData = "game=CODM&user_key=" + userKey + "&serial=" + UUID;
-            URL url = new URL("https://phantomcodes.x10.mx/connect");
+            URL url = new URL("https://my-angge.x10.mx/connect");
             HttpsURLConnection conn = (HttpsURLConnection) url.openConnection();
             conn.setRequestMethod("POST");
             conn.setRequestProperty("Content-Type", "application/x-www-form-urlencoded");
